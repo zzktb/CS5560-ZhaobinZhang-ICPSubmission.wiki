@@ -1,3 +1,5 @@
+## All code and materials can be found in the following link [https://github.com/zzktb/CS5560-ZhaobinZhang-ICPSubmission/tree/master/ICP-3](https://github.com/zzktb/CS5560-ZhaobinZhang-ICPSubmission/tree/master/ICP-3)
+
 ## Data: Abstraction on lung cancer
 
 The dataset (inputs) used in this ICP is 5 abstractions from lung cancer-related papers. A screenshot is shown below to provide a quick view of the content of the data.
@@ -6,7 +8,7 @@ The dataset (inputs) used in this ICP is 5 abstractions from lung cancer-related
 
 ## Triplets Extraction: SparkOpenIE.scala
 
-Several modifications need to be made before run the code. 
+Several modifications need to be made before running the code. 
 
 1. change `val input` with `my_inputs.txt`, this is the inputs and each sentence will be analyzed to extract triplets.
 
