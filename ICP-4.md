@@ -20,3 +20,18 @@ The results of POS statistics are illustrated in the figure below.
 The results of synonyms are shown below.
 
 ![getpos_3](https://github.com/zzktb/CS5560-ZhaobinZhang-ICPSubmission/blob/master/ICP-4/documents/get_pos_3.png?raw=true)
+
+### d. Medical Words Statistics
+Before executing code, need to specify the input arguments, i.e., bioconcept, inputfile and results format. The figure below shows the arguments need to specified.
+
+![medical_1](https://github.com/zzktb/CS5560-ZhaobinZhang-ICPSubmission/blob/master/ICP-4/documents/medical_1.png?raw=true)
+
+
+In the next code snippet, the section in red rectangle is to specify the input arguments. 
+
+![medical_2](https://github.com/zzktb/CS5560-ZhaobinZhang-ICPSubmission/blob/master/ICP-4/documents/medical_2.png?raw=true)
+
+The results are shown in the next figure. 
+
+![medical_3](https://github.com/zzktb/CS5560-ZhaobinZhang-ICPSubmission/blob/master/ICP-4/documents/medical_3.png?raw=true)
+
